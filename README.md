@@ -41,7 +41,7 @@ Then apply the appropriate [class name](#class-names) for the spinner of your ch
 Class names
 -----------
 
-The full list of loading indicator class names are shown below. To see them in action, visit http://css-spinners.com/.
+The full list of loading indicator class names are shown below. To see them in action, open [examples.html](examples.html) from a copy of this repository in your browser.
 
 | Class                  | Description                                                    |
 | ---------------------- | -------------------------------------------------------------- |
@@ -69,6 +69,8 @@ Customize with Sass
 -------------------
 
 Many of the spinners in this collection can be customized by tweaking variables included in the Sass [source files](sass/spinner).
+
+The Sass files import `compass/css3`, so you need your own Compass setup to compile them. This repository has no build step: the CSS files in `css/` are the source, and a change in `sass/` does not reach them. To change a spinner here, edit its file in `css/spinner/` and make the same change in `css/spinners.css`.
 
 
 Install with Bower

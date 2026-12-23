@@ -4,7 +4,7 @@ Contributions are encouraged! To contribute:
 
 1. Fork this repository
 2. Choose a unique class name for your loading indicator that ends in "-loader"
-3. Create a couple of variables in the Sass code to customize your spinner (don't forget to add "!default" after the variable definition)
+3. Add your spinner as a CSS file in `css/spinner/`, put the same rules in `css/spinners.css`, and add it to `examples.html`
 4. Commit your changes to your fork
 5. Create a pull request!
 
