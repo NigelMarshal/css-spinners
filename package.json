@@ -26,9 +26,5 @@
     "sass/**/*.sass",
     "LICENSE",
     "README.md"
-  ],
-  "devDependencies": {
-    "gulp": "^3.9.0",
-    "gulp-ruby-sass": "^1.0.5"
-  }
+  ]
 }
